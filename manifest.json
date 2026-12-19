@@ -1,0 +1,472 @@
+{
+ "analyst": {
+  "consensus": 189,
+  "full": 309,
+  "outage": false,
+  "unavailable": 0
+ },
+ "assets": {
+  "db": {
+   "id": "db-0097a5b7e1b84b64-20261219T005715-a793.sqlite.gz",
+   "name": "db-0097a5b7e1b84b64-20261219T005715-a793.sqlite.gz",
+   "raw_size": 209133568,
+   "sha256": "bf4b3a3012ac68bf1ed0be863692a8380abd7254886d72877afde402367bb56c",
+   "size": 24654351
+  },
+  "map_market": {
+   "id": "map_market-20261219T005715-a793.json.gz",
+   "name": "map_market-20261219T005715-a793.json.gz",
+   "raw_size": 0,
+   "sha256": "5519665dfdf6fbb73b632358f04c7e079a1f74da208b27d6803fad6231f710df",
+   "size": 106648
+  },
+  "map_opportunity": {
+   "id": "map_opportunity-20261219T005715-a793.json.gz",
+   "name": "map_opportunity-20261219T005715-a793.json.gz",
+   "raw_size": 0,
+   "sha256": "d8d11b353af0495368182b3fa728362f28c9e7ac721c7ebd723a8fce456b5d79",
+   "size": 64453
+  },
+  "map_sp500": {
+   "id": "map_sp500-20261219T005715-a793.json.gz",
+   "name": "map_sp500-20261219T005715-a793.json.gz",
+   "raw_size": 0,
+   "sha256": "9fa230aa79b3eaf445e6c9936622ababdabca4cc07e381b4e77806e776d790a0",
+   "size": 35659
+  },
+  "peer_medians": {
+   "id": "peer_medians-20261219T005715-a793.json.gz",
+   "mtime": 1797640964.933557,
+   "name": "peer_medians-20261219T005715-a793.json.gz",
+   "raw_size": 109102,
+   "sha256": "5e3c5a4ca24a4fc1e4bdc95a1fe794341b30d42947ccb1b830ccf31a02b299bf",
+   "size": 43031,
+   "window": [
+    "CY2020",
+    "CY2025"
+   ]
+  }
+ },
+ "code_commit": "1db0663cc9991ad85d8e9c1eeabb09c954a3ab9f",
+ "eligible_count": 309,
+ "files": [
+  {
+   "bytes": 24654351,
+   "name": "db-0097a5b7e1b84b64-20261219T005715-a793.sqlite.gz",
+   "sha256": "bf4b3a3012ac68bf1ed0be863692a8380abd7254886d72877afde402367bb56c"
+  },
+  {
+   "bytes": 106648,
+   "name": "map_market-20261219T005715-a793.json.gz",
+   "sha256": "5519665dfdf6fbb73b632358f04c7e079a1f74da208b27d6803fad6231f710df"
+  },
+  {
+   "bytes": 64453,
+   "name": "map_opportunity-20261219T005715-a793.json.gz",
+   "sha256": "d8d11b353af0495368182b3fa728362f28c9e7ac721c7ebd723a8fce456b5d79"
+  },
+  {
+   "bytes": 35659,
+   "name": "map_sp500-20261219T005715-a793.json.gz",
+   "sha256": "9fa230aa79b3eaf445e6c9936622ababdabca4cc07e381b4e77806e776d790a0"
+  },
+  {
+   "bytes": 43031,
+   "name": "peer_medians-20261219T005715-a793.json.gz",
+   "sha256": "5e3c5a4ca24a4fc1e4bdc95a1fe794341b30d42947ccb1b830ccf31a02b299bf"
+  }
+ ],
+ "format": 1,
+ "full_count": 309,
+ "ledger": {
+  "filled": 1368,
+  "rows": 2763,
+  "sessions": 23
+ },
+ "maps": {
+  "market": {
+   "built_at": "2026-12-19T00:56:44.906765Z",
+   "run_id": ""
+  },
+  "opportunity": {
+   "built_at": "2026-12-19T00:56:43.964650Z",
+   "run_id": "0097a5b7e1b84b64"
+  },
+  "sp500": {
+   "built_at": "2026-12-19T00:56:44.693242Z",
+   "run_id": ""
+  }
+ },
+ "maps_omitted": [],
+ "mirror": {
+  "cut": "46598429fcc6bea1",
+  "market_only": true,
+  "previous": {
+   "files": [
+    "db-3366a36031054c04-20261218T222325-70d2.sqlite.gz",
+    "map_market-20261218T222325-70d2.json.gz",
+    "map_opportunity-20261218T222325-70d2.json.gz",
+    "map_sp500-20261218T222325-70d2.json.gz",
+    "peer_medians-20261218T222325-70d2.json.gz"
+   ],
+   "run_finished_at": "2026-12-18T22:08:00.857039Z",
+   "run_id": "3366a36031054c04"
+  },
+  "sentiment": {
+   "public_names": 625,
+   "public_sets": [
+    "map_sp500 tiles",
+    "kept runs: match, very_close"
+   ],
+   "rows": {
+    "sentiment": 537,
+    "sentiment_daily": 8300,
+    "sentiment_items": 4552
+   },
+   "rule": "public names only"
+  },
+  "source": "snapshot-actions",
+  "tables": [
+   "runs",
+   "results",
+   "scan_snapshots",
+   "screen_temperature",
+   "map_snapshot",
+   "kpi_payload",
+   "kpi_filings",
+   "kpi_crosscheck",
+   "holdings_13f",
+   "holders13f_cursor",
+   "shareholder_yield",
+   "practice_rule_lines",
+   "practice_book_runs",
+   "sentiment",
+   "sentiment_items",
+   "sentiment_daily"
+  ]
+ },
+ "produced_at": "2026-12-19T00:57:15.600765Z",
+ "produced_by": "actions",
+ "published_at": "2026-12-19T00:57:45.989237Z",
+ "quotes": "ok",
+ "results": 4402,
+ "rows_skipped": 0,
+ "run_finished_at": "2026-12-19T00:42:40.416267Z",
+ "run_id": "0097a5b7e1b84b64",
+ "run_started_at": "2026-12-19T00:42:26.779468Z",
+ "schema_major": 1,
+ "schema_tables": {
+  "holders13f_cursor": [
+   "cik",
+   "checked_at",
+   "last_accession",
+   "report_date",
+   "rows",
+   "unmapped_rows",
+   "matched_value_share",
+   "quarters"
+  ],
+  "holdings_13f": [
+   "id",
+   "cik",
+   "report_date",
+   "accession",
+   "filed_at",
+   "cusip",
+   "ticker",
+   "name_of_issuer",
+   "shares",
+   "value_usd"
+  ],
+  "kpi_crosscheck": [
+   "id",
+   "ticker",
+   "metric",
+   "period",
+   "source_a",
+   "source_b",
+   "value_a",
+   "value_b",
+   "diff_pct",
+   "found_at",
+   "resolved_at"
+  ],
+  "kpi_filings": [
+   "accession",
+   "ticker",
+   "form",
+   "period_end",
+   "filed",
+   "source",
+   "facts_kept",
+   "bytes",
+   "parse_ms",
+   "rss_peak_mb",
+   "fetched_at"
+  ],
+  "kpi_payload": [
+   "ticker",
+   "cik",
+   "schema_version",
+   "payload",
+   "newest_accession",
+   "newest_filed",
+   "source",
+   "facts_z",
+   "discovery",
+   "built_at"
+  ],
+  "map_snapshot": [
+   "scope",
+   "as_of",
+   "market_status",
+   "next_trade_date",
+   "quote_as_of_session",
+   "taxonomy",
+   "source",
+   "totals",
+   "path",
+   "bytes"
+  ],
+  "practice_book_runs": [
+   "run_date",
+   "run_id",
+   "applied_at",
+   "match_tickers",
+   "spy_close",
+   "entered",
+   "exited"
+  ],
+  "practice_rule_lines": [
+   "id",
+   "ticker",
+   "entry_run_id",
+   "entry_date",
+   "entry_price",
+   "entry_value",
+   "shares",
+   "spy_entry",
+   "spy_shares",
+   "rejected_streak",
+   "last_price",
+   "last_date",
+   "exit_date",
+   "exit_price",
+   "exit_reason",
+   "spy_exit"
+  ],
+  "results": [
+   "id",
+   "run_id",
+   "ticker",
+   "name",
+   "sector",
+   "industry",
+   "status",
+   "blocking_gate_count",
+   "metrics",
+   "report"
+  ],
+  "runs": [
+   "id",
+   "status",
+   "universe",
+   "universe_source",
+   "params",
+   "preset_id",
+   "started_at",
+   "finished_at",
+   "total",
+   "completed",
+   "summary",
+   "error",
+   "ticker_list",
+   "cursor_index",
+   "resume_count",
+   "last_ticker",
+   "cancel_requested",
+   "config_snapshot",
+   "finalized_at"
+  ],
+  "scan_snapshots": [
+   "id",
+   "run_id",
+   "run_date",
+   "ticker",
+   "tier",
+   "price",
+   "intrinsic_value",
+   "mos",
+   "blocking_gate_count",
+   "gate_states",
+   "sector",
+   "r1m",
+   "r3m",
+   "r6m",
+   "r12m",
+   "spy1m",
+   "spy3m",
+   "spy6m",
+   "spy12m",
+   "priced_through"
+  ],
+  "screen_temperature": [
+   "run_id",
+   "sector",
+   "run_date",
+   "screened",
+   "match",
+   "very_close",
+   "median_mos_full",
+   "top_fail_gate",
+   "rulebook_rev",
+   "top_fail_count"
+  ],
+  "sentiment": [
+   "ticker",
+   "score",
+   "raw",
+   "volume",
+   "trend",
+   "source_counts",
+   "source_scores",
+   "source_fetched",
+   "sources_skipped",
+   "state",
+   "scorer",
+   "as_of",
+   "newest_item_at"
+  ],
+  "sentiment_daily": [
+   "ticker",
+   "date",
+   "n",
+   "score",
+   "pos",
+   "neg",
+   "top",
+   "recent",
+   "state",
+   "updated_at",
+   "sum_w",
+   "sum_wp",
+   "by_source",
+   "seen_keys"
+  ],
+  "sentiment_items": [
+   "ticker",
+   "role",
+   "item_key",
+   "source",
+   "kind",
+   "title",
+   "url",
+   "publisher",
+   "published_at",
+   "polarity",
+   "item_score",
+   "weight",
+   "hits",
+   "provider_label",
+   "as_of"
+  ],
+  "shareholder_yield": [
+   "ticker",
+   "cik",
+   "period",
+   "period_end",
+   "dividends",
+   "buybacks_gross",
+   "issuance",
+   "net_buybacks",
+   "debt_repaid",
+   "debt_issued",
+   "net_debt_paydown",
+   "cfo",
+   "capex",
+   "fcf",
+   "coverage",
+   "missing_tags",
+   "fetched_at"
+  ]
+ },
+ "shortfalls": [
+  "fill"
+ ],
+ "sources": {
+  "bls": {
+   "latency_ms": 214.0,
+   "ok": false
+  },
+  "cnbc": {
+   "latency_ms": 391.2,
+   "ok": true
+  },
+  "edgar": {
+   "latency_ms": 443.0,
+   "ok": true
+  },
+  "eia": {
+   "latency_ms": 114.7,
+   "ok": false
+  },
+  "federal_reserve": {
+   "latency_ms": 100.2,
+   "ok": true
+  },
+  "finviz": {
+   "latency_ms": 34.3,
+   "ok": false
+  },
+  "google_news": {
+   "latency_ms": 502.2,
+   "ok": true
+  },
+  "marketwatch": {
+   "latency_ms": 137.2,
+   "ok": true
+  },
+  "nasdaq": {
+   "latency_ms": 216.7,
+   "ok": true
+  },
+  "nasdaq_analyst": {
+   "latency_ms": 254.0,
+   "ok": true
+  },
+  "nasdaq_market_info": {
+   "latency_ms": 218.5,
+   "ok": true
+  },
+  "sec_current": {
+   "latency_ms": 6452.3,
+   "ok": true
+  },
+  "sec_fulltext": {
+   "latency_ms": 768.8,
+   "ok": true
+  },
+  "wikipedia": {
+   "latency_ms": 152.4,
+   "ok": true
+  },
+  "yahoo": {
+   "latency_ms": 605.2,
+   "ok": false
+  }
+ },
+ "sources_required": [
+  "nasdaq",
+  "nasdaq_market_info",
+  "edgar"
+ ],
+ "stage2": {
+  "budget_min": 20.0,
+  "eligible": 309,
+  "promoted": 309,
+  "timeboxed": false
+ },
+ "total": 4402,
+ "user_data_at": "",
+ "user_rows_at": ""
+}
